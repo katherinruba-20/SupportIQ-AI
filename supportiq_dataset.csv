@@ -1,0 +1,19 @@
+Enquiry,Category,Priority
+My website is down urgently,Website Development,High
+I need a new business website,Website Development,Medium
+Tell me about website services,Website Development,Low
+My app interface is broken urgently,UI/UX,High
+I need mobile app UI design,UI/UX,Medium
+Do you offer UI design services,UI/UX,Low
+Our AI chatbot has stopped working,AI/ML,High
+I need a machine learning model,AI/ML,Medium
+Tell me about AI services,AI/ML,Low
+Our system has a security breach,Cybersecurity,High
+We need a security audit,Cybersecurity,Medium
+Do you provide security services,Cybersecurity,Low
+We urgently need the final quotation,Pricing,High
+Please provide a project quotation,Pricing,Medium
+What is your general price range,Pricing,Low
+I urgently need assistance,General Enquiry,High
+I want to discuss a project,General Enquiry,Medium
+What services do you provide,General Enquiry,Low
